@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chat - Temporary Messenger</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <div class="chat-container">
+    <div class="sidebar">
+      <div class="sidebar-header">
+        <h3>Online Users</h3>
+        <button id="logoutButton" class="logout-btn">Logout</button>
+      </div>
+      <div id="userList" class="user-list"></div>
+    </div>
+    <div class="chat-main">
+      <div class="chat-header">
+        <h3 id="chatHeader">Select a user to chat</h3>
+      </div>
+      <div id="messagesContainer" class="messages-container"></div>
+      <div id="typingIndicator" class="typing-indicator" style="display:none;"></div>
+      <div class="message-input-container">
+        <textarea id="messageInput" placeholder="Type a message..."></textarea>
+        <button id="sendButton">Send</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="/js/utils.js"></script>
+  <script src="/js/chat.js"></script>
+</body>
+</html>
